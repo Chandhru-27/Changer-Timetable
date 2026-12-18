@@ -8,7 +8,11 @@ export function getScheduleDisplayDays(rows, allDays) {
   const patternDays = rows
     .map((session) => parseDayPattern(session.dayPattern, orderedDays))
     .find((days) => days.length === 5);
-  if (patternDays) return patternDays;
+  if (patternDays) {
+    // A moved class can sit outside its pattern; never drop its column.
+    const shown = new Set(patternDays.map(normalizeDay));
+    return [...daysInData].every((day) => shown.has(day)) ? patternDays : orderedDays;
+  }
 
   if (orderedDays.length <= 5) return orderedDays;
   if (daysInData.has('monday')) return orderedDays.filter((day) => normalizeDay(day) !== 'saturday').slice(0, 5);

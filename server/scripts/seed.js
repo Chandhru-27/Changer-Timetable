@@ -193,11 +193,12 @@ async function insertDepartmentPolicy(client, department, policy, source) {
 async function seedRooms(client, roomRows, sessions) {
   const byId = new Map();
   const byNumber = new Map();
+  const pending = [];
   for (const row of roomRows) {
     const room = normalizeRoom(row);
     byId.set(room.id, room);
     byNumber.set(room.roomNumber, room);
-    await insertRoom(client, room);
+    pending.push(room);
   }
 
   // Match by room number first: schedule room ids do not line up with rooms_new.csv ids.
@@ -236,8 +237,10 @@ async function seedRooms(client, roomRows, sessions) {
     };
     byId.set(id, fallback);
     bySessionNumber.set(row.room_number, fallback);
-    await insertRoom(client, fallback);
+    pending.push(fallback);
   }
+
+  await insertRooms(client, pending);
 
   return bySessionNumber;
 }
@@ -273,24 +276,12 @@ function normalizeRoom(row) {
   };
 }
 
-async function insertRoom(client, room) {
-  await client.query(
-    `INSERT INTO rooms
-      (id, room_number, block, description, is_lab, room_type, min_capacity, max_capacity,
-       has_projector, has_ac, tech_level, maintained_by_id, green_board, lcs_available,
-       smart_board, allow_conflicts, source)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17)
-     ON CONFLICT (id) DO UPDATE SET
-       room_number = excluded.room_number,
-       block = excluded.block,
-       description = excluded.description,
-       is_lab = excluded.is_lab,
-       room_type = excluded.room_type,
-       min_capacity = excluded.min_capacity,
-       max_capacity = excluded.max_capacity,
-       allow_conflicts = excluded.allow_conflicts,
-       source = excluded.source`,
-    [
+async function insertRooms(client, rooms) {
+  await insertMany(client, 'rooms', `
+    id, room_number, block, description, is_lab, room_type, min_capacity, max_capacity,
+    has_projector, has_ac, tech_level, maintained_by_id, green_board, lcs_available,
+    smart_board, allow_conflicts, source
+  `, rooms.map((room) => [
       room.id,
       room.roomNumber,
       room.block,
@@ -308,61 +299,61 @@ async function insertRoom(client, room) {
       room.smartBoard,
       room.allowConflicts,
       room.source
-    ]
-  );
+  ]));
 }
 
 async function seedReferenceData(client, sessions) {
-  for (const { row } of sessions) {
-    await client.query(
-      `INSERT INTO teachers (id, name, staff_code)
-       VALUES ($1, $2, $3)
-       ON CONFLICT (id) DO UPDATE SET
-         name = coalesce(excluded.name, teachers.name),
-         staff_code = coalesce(excluded.staff_code, teachers.staff_code)`,
-      [Number(row.teacher_id), row.teacher_name || `Teacher ${row.teacher_id}`, row.staff_code || null]
-    );
+  const teachers = new Map();
+  const courses = new Map();
+  const groups = new Map();
+  // Duplicates are merged here: one INSERT cannot upsert the same row twice. Later non-null values win.
+  const merge = (map, key, values) => {
+    const previous = map.get(key);
+    map.set(key, previous ? values.map((value, i) => value ?? previous[i]) : values);
+  };
 
-    await client.query(
-      `INSERT INTO course_instances
-        (id, course_code, course_name, department, semester, lecture_hours, tutorial_hours, practical_hours, raw_payload)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9)
-       ON CONFLICT (id) DO UPDATE SET
-         course_code = coalesce(excluded.course_code, course_instances.course_code),
-         course_name = coalesce(excluded.course_name, course_instances.course_name),
-         department = coalesce(excluded.department, course_instances.department),
-         semester = coalesce(excluded.semester, course_instances.semester),
-         lecture_hours = coalesce(excluded.lecture_hours, course_instances.lecture_hours),
-         tutorial_hours = coalesce(excluded.tutorial_hours, course_instances.tutorial_hours),
-         practical_hours = coalesce(excluded.practical_hours, course_instances.practical_hours)`,
-      [
-        baseInstanceId(row.course_instance_id),
-        row.course_code || null,
-        row.course_name || null,
-        row.department || null,
-        toNullableInt(row.semester),
-        toNullableNumber(row.lecture_hours),
-        toNullableNumber(row.tutorial_hours),
-        toNullableNumber(row.practical_hours),
-        row
-      ]
-    );
+  for (const { row } of sessions) {
+    const teacherId = Number(row.teacher_id);
+    merge(teachers, teacherId, [teacherId, row.teacher_name || `Teacher ${row.teacher_id}`, row.staff_code || null]);
+
+    const courseId = baseInstanceId(row.course_instance_id);
+    const rawPayload = courses.get(courseId)?.at(-1) ?? row;
+    merge(courses, courseId, [
+      courseId,
+      row.course_code || null,
+      row.course_name || null,
+      row.department || null,
+      toNullableInt(row.semester),
+      toNullableNumber(row.lecture_hours),
+      toNullableNumber(row.tutorial_hours),
+      toNullableNumber(row.practical_hours),
+      rawPayload
+    ]);
 
     if (row.group_name) {
-      await client.query(
-        `INSERT INTO student_groups (name, department, semester, group_index)
-         VALUES ($1, $2, $3, $4)
-         ON CONFLICT (name) DO UPDATE SET
-           department = coalesce(excluded.department, student_groups.department),
-           semester = coalesce(excluded.semester, student_groups.semester),
-           group_index = coalesce(excluded.group_index, student_groups.group_index)`,
-        [row.group_name, row.department || null, toNullableInt(row.semester), toNullableInt(row.group_index)]
-      );
+      merge(groups, row.group_name, [row.group_name, row.department || null, toNullableInt(row.semester), toNullableInt(row.group_index)]);
     }
+  }
+
+  await insertMany(client, 'teachers', 'id, name, staff_code', [...teachers.values()]);
+  await insertMany(client, 'course_instances',
+    'id, course_code, course_name, department, semester, lecture_hours, tutorial_hours, practical_hours, raw_payload',
+    [...courses.values()]);
+  await insertMany(client, 'student_groups', 'name, department, semester, group_index', [...groups.values()]);
+}
+
+// Many rows per statement: one query per row takes many minutes against a remote database.
+async function insertMany(client, table, columns, rows) {
+  for (let start = 0; start < rows.length; start += 500) {
+    const chunk = rows.slice(start, start + 500);
+    let parameter = 0;
+    const tuples = chunk.map((row) => `(${row.map(() => `$${++parameter}`).join(', ')})`);
+    await client.query(`INSERT INTO ${table} (${columns}) VALUES ${tuples.join(', ')}`, chunk.flat());
   }
 }
 
 async function seedSessions(client, sessions, timeConfig, roomMap) {
+  const values = [];
   for (const item of sessions) {
     const { row, index, sourceFile, scheduleType } = item;
     const room = roomMap.get(row.room_number);
@@ -374,28 +365,7 @@ async function seedSessions(client, sessions, timeConfig, roomMap) {
     });
     const slot = await resolveImportedSlot(client, scheduleType, row, timeConfig);
 
-    await client.query(
-      `INSERT INTO sessions (
-        external_id, schedule_type, source_file, source_index, course_instance_id, course_code,
-        course_code_display, course_name, session_type, session_number, practical_hours, lecture_hours,
-        tutorial_hours, teacher_id, room_id, day, slot_key, slot_index, session_name, time_label,
-        start_minute, end_minute, student_count, total_students, capacity, is_batched, batch_info,
-        num_batches, batch_number, batch_label, group_name, group_index, department, semester,
-        day_pattern, is_co_scheduled, co_schedule_id, co_schedule_group_size, co_schedule_partner_teachers,
-        co_schedule_info, partner_instance_id, partner_group, capacity_info, raw_payload,
-        allow_room_conflicts, source_course_instance_key, partner_course_instance_key, section_index
-      )
-      VALUES (
-        $1, $2, $3, $4, $5, $6,
-        $7, $8, $9, $10, $11, $12,
-        $13, $14, $15, $16, $17, $18, $19, $20,
-        $21, $22, $23, $24, $25, $26, $27,
-        $28, $29, $30, $31, $32, $33, $34,
-        $35, $36, $37, $38, $39,
-        $40, $41, $42, $43, $44,
-        $45, $46, $47, $48
-      )`,
-      [
+    values.push([
         `${scheduleType}:${index}`,
         scheduleType,
         sourceFile,
@@ -444,9 +414,19 @@ async function seedSessions(client, sessions, timeConfig, roomMap) {
         String(row.course_instance_id),
         row.partner_instance_id ? String(row.partner_instance_id) : null,
         sectionIndex(row)
-      ]
-    );
+    ]);
   }
+
+  await insertMany(client, 'sessions', `
+    external_id, schedule_type, source_file, source_index, course_instance_id, course_code,
+    course_code_display, course_name, session_type, session_number, practical_hours, lecture_hours,
+    tutorial_hours, teacher_id, room_id, day, slot_key, slot_index, session_name, time_label,
+    start_minute, end_minute, student_count, total_students, capacity, is_batched, batch_info,
+    num_batches, batch_number, batch_label, group_name, group_index, department, semester,
+    day_pattern, is_co_scheduled, co_schedule_id, co_schedule_group_size, co_schedule_partner_teachers,
+    co_schedule_info, partner_instance_id, partner_group, capacity_info, raw_payload,
+    allow_room_conflicts, source_course_instance_key, partner_course_instance_key, section_index
+  `, values);
 }
 
 async function resolveImportedSlot(client, scheduleType, row, timeConfig) {
