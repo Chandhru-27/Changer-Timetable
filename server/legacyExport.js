@@ -1,3 +1,4 @@
+import { isSectionSemester } from './section.js';
 export const labCsvHeaders = [
   'day',
   'session_name',
@@ -65,18 +66,22 @@ export const theoryCsvHeaders = [
 
 export const secondYearLabCsvHeaders = [
   ...labCsvHeaders,
-  'capacity_info'
+  'capacity_info',
+  'section_id'
 ];
 
 export const secondYearTheoryCsvHeaders = [
   ...theoryCsvHeaders.slice(0, 21),
   'bundle_half',
   'section_id',
+  'bundle_id',
+  'bundle_position',
+  'delivery_mode',
   ...theoryCsvHeaders.slice(21)
 ];
 
 export function csvHeadersFor(type, semester) {
-  if (Number(semester) === 3) {
+  if (isSectionSemester(semester)) {
     return type === 'lab' ? secondYearLabCsvHeaders : secondYearTheoryCsvHeaders;
   }
   return type === 'lab' ? labCsvHeaders : theoryCsvHeaders;
@@ -127,6 +132,7 @@ export function toLegacySession(row) {
       co_schedule_group_size: row.co_schedule_group_size,
       co_schedule_partner_teachers: row.co_schedule_partner_teachers,
       co_schedule_info: row.co_schedule_info,
+      section_id: row.section_id ?? rawPayload.section_id ?? row.section_index ?? null,
       partner_group: row.partner_group
     };
   }
@@ -141,7 +147,10 @@ export function toLegacySession(row) {
     tutorial_hours: row.tutorial_hours,
     partner_instance_id: partnerCourseInstanceKey,
     bundle_half: row.bundle_half ?? rawPayload.bundle_half ?? null,
-    section_id: row.section_id ?? rawPayload.section_id ?? row.section_index ?? null
+    section_id: row.section_id ?? rawPayload.section_id ?? row.section_index ?? null,
+    bundle_id: rawPayload.bundle_id ?? null,
+    bundle_position: rawPayload.bundle_position ?? null,
+    delivery_mode: rawPayload.delivery_mode ?? null
   };
 }
 

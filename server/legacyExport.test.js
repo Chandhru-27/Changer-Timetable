@@ -14,7 +14,7 @@ const expectedSecondYearTheoryHeaders = [
   'day', 'time_slot', 'slot_index', 'course_instance_id', 'course_code', 'course_name',
   'session_type', 'session_number', 'teacher_id', 'teacher_name', 'staff_code', 'room_id',
   'room_number', 'block', 'student_count', 'lecture_hours', 'tutorial_hours', 'schedule_type',
-  'is_co_scheduled', 'capacity_info', 'partner_instance_id', 'bundle_half', 'section_id',
+  'is_co_scheduled', 'capacity_info', 'partner_instance_id', 'bundle_half', 'section_id', 'bundle_id', 'bundle_position', 'delivery_mode',
   'group_name', 'group_index', 'department', 'semester', 'day_pattern'
 ];
 
@@ -25,7 +25,8 @@ const expectedSecondYearLabHeaders = [
   'is_batched', 'batch_info', 'num_batches', 'schedule_type', 'group_name', 'group_index',
   'department', 'semester', 'day_pattern', 'is_co_scheduled', 'co_schedule_id',
   'co_schedule_group_size', 'co_schedule_partner_teachers', 'co_schedule_info', 'batch_number',
-  'batch_label', 'capacity_info'
+  'batch_label', 'capacity_info',
+  'section_id'
 ];
 
 test('uses the exact second-year theory and lab CSV headers for Semester 3', () => {

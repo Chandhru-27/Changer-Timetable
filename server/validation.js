@@ -100,14 +100,14 @@ export async function findSessionConflicts(client, nextSession, excludeSessionId
        FROM sessions
        WHERE status = 'active'
          AND NOT (id = ANY($1::bigint[]))
-         AND semester = 3
          AND department = $2
          AND section_index = $3
          AND day = $4
          AND int4range(start_minute, end_minute, '[)') && int4range($5, $6, '[)')
+         AND semester = $7
        ORDER BY start_minute
        LIMIT 5`,
-      [excludedIds, nextSession.department, sectionIndex, nextSession.day, nextSession.start_minute, nextSession.end_minute]
+      [excludedIds, nextSession.department, sectionIndex, nextSession.day, nextSession.start_minute, nextSession.end_minute, Number(nextSession.semester)]
     );
 
     for (const row of sectionRows.rows) {

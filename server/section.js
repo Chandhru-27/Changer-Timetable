@@ -1,3 +1,11 @@
+// Sem 3 (odd cycle) plus Sem 2 and 4 (even cycle) are timetabled per section.
+export const SECTION_SEMESTERS = [2, 3, 4];
+export const SECTION_SEMESTERS_SQL = SECTION_SEMESTERS.join(', ');
+
+export function isSectionSemester(semester) {
+  return SECTION_SEMESTERS.includes(Number(semester));
+}
+
 export function getSourceCourseInstanceKey(session) {
   const value = session?.source_course_instance_key ?? session?.sourceCourseInstanceId ?? session?.raw_payload?.course_instance_id ?? session?.course_instance_id;
   return value === undefined || value === null || value === '' ? null : String(value);
@@ -9,7 +17,7 @@ export function getPartnerCourseInstanceKey(session) {
 }
 
 export function getSectionIndex(session) {
-  if (Number(session?.semester) !== 3) return null;
+  if (!isSectionSemester(session?.semester)) return null;
   const explicitIndex = Number(session?.section_index ?? session?.sectionIndex);
   if (Number.isInteger(explicitIndex) && explicitIndex >= 0) return explicitIndex;
   const match = getSourceCourseInstanceKey(session)?.match(/__s(\d+)$/i);
@@ -17,7 +25,7 @@ export function getSectionIndex(session) {
 }
 
 export function resolveManualSectionIndex(session, inferredIndex = null) {
-  if (Number(session?.semester) !== 3) return null;
+  if (!isSectionSemester(session?.semester)) return null;
   for (const value of [session?.sectionIndex, session?.section_index, inferredIndex]) {
     if (value === null || value === undefined || value === '') continue;
     const index = Number(value);
@@ -34,7 +42,7 @@ export function getSectionLabel(session) {
 export function getSectionKey(session) {
   const index = getSectionIndex(session);
   if (index === null || !session?.department) return null;
-  return `${session.department}:semester-3:section-${index}`;
+  return `${session.department}:semester-${Number(session.semester)}:section-${index}`;
 }
 
 export function isSectionSession(session) {
@@ -59,7 +67,7 @@ export function hasSamePairedCourseSet(left, right) {
 
 export function isReciprocalPairedOccurrence(left, right) {
   if (!isPairedSectionSession(left) || !isPairedSectionSession(right)) return false;
-  if (left?.department !== right?.department) return false;
+  if (left?.department !== right?.department || Number(left?.semester) !== Number(right?.semester)) return false;
   if (getSectionIndex(left) !== getSectionIndex(right)) return false;
   if (getSourceCourseInstanceKey(left) !== getPartnerCourseInstanceKey(right)) return false;
   if (getPartnerCourseInstanceKey(left) !== getSourceCourseInstanceKey(right)) return false;

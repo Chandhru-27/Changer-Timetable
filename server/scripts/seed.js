@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parse as parseCsv } from 'csv-parse/sync';
 import yaml from 'js-yaml';
@@ -6,6 +7,7 @@ import { config } from '../config.js';
 import { pool, withTransaction, closePool } from '../db.js';
 import { normalizeDay, parseTimeRange } from '../time.js';
 import { getRoomCapacity, getRoomType } from '../roomRules.js';
+import { isSectionSemester } from '../section.js';
 
 const BYPASS_ROOMS = new Set([
   'A104/105',
@@ -58,6 +60,9 @@ export async function seedDatabase() {
     const roomMap = await seedRooms(client, roomRows, allSessions);
     await seedReferenceData(client, allSessions);
     await seedSessions(client, allSessions, timeConfig, roomMap);
+
+    // TRUNCATE drops the virtual partition rooms created by migration 014.
+    await client.query(await fs.readFile(path.join(config.rootDir, 'db/migrations/014_virtual_room_partitions.sql'), 'utf8'));
 
     await client.query(
       `INSERT INTO app_settings (key, value)
@@ -195,20 +200,24 @@ async function seedRooms(client, roomRows, sessions) {
     await insertRoom(client, room);
   }
 
+  // Match by room number first: schedule room ids do not line up with rooms_new.csv ids.
+  let nextId = Math.max(0, ...roomRows.map((row) => Number(row.id)), ...sessions.map(({ row }) => Number(row.room_id))) + 1000;
+  const bySessionNumber = new Map();
   for (const { row } of sessions) {
-    const scheduleRoomId = Number(row.room_id);
-    if (byId.has(scheduleRoomId)) continue;
+    if (bySessionNumber.has(row.room_number)) continue;
 
-    const byCurrentNumber = byNumber.get(row.room_number);
-    if (byCurrentNumber) {
-      byId.set(scheduleRoomId, { ...byCurrentNumber, resolvedId: byCurrentNumber.id });
+    const known = byNumber.get(row.room_number);
+    if (known) {
+      bySessionNumber.set(row.room_number, known);
       continue;
     }
 
+    const sourceId = Number(row.room_id);
+    const id = byId.has(sourceId) ? nextId++ : sourceId;
     const fallback = {
-      id: scheduleRoomId,
-      resolvedId: scheduleRoomId,
-      roomNumber: row.room_number || `ROOM-${scheduleRoomId}`,
+      id,
+      resolvedId: id,
+      roomNumber: row.room_number || `ROOM-${id}`,
       block: row.block || null,
       description: 'Imported from schedule because it is absent in rooms_new.csv',
       isLab: row.schedule_type === 'lab' || getRoomType(row.room_number) === 'lab',
@@ -225,12 +234,12 @@ async function seedRooms(client, roomRows, sessions) {
       allowConflicts: BYPASS_ROOMS.has(row.room_number),
       source: 'schedule_fallback'
     };
-    byId.set(scheduleRoomId, fallback);
-    byNumber.set(fallback.roomNumber, fallback);
+    byId.set(id, fallback);
+    bySessionNumber.set(row.room_number, fallback);
     await insertRoom(client, fallback);
   }
 
-  return byId;
+  return bySessionNumber;
 }
 
 function normalizeRoom(row) {
@@ -327,7 +336,7 @@ async function seedReferenceData(client, sessions) {
          tutorial_hours = coalesce(excluded.tutorial_hours, course_instances.tutorial_hours),
          practical_hours = coalesce(excluded.practical_hours, course_instances.practical_hours)`,
       [
-        Number(row.course_instance_id),
+        baseInstanceId(row.course_instance_id),
         row.course_code || null,
         row.course_name || null,
         row.department || null,
@@ -356,8 +365,8 @@ async function seedReferenceData(client, sessions) {
 async function seedSessions(client, sessions, timeConfig, roomMap) {
   for (const item of sessions) {
     const { row, index, sourceFile, scheduleType } = item;
-    const room = roomMap.get(Number(row.room_id));
-    const roomId = room?.resolvedId || Number(row.room_id);
+    const room = roomMap.get(row.room_number);
+    const roomId = room.resolvedId;
     const roomCapacity = getRoomCapacity(row.room_number, {
       maxCapacity: room?.maxCapacity,
       capacity: toNullableInt(row.capacity),
@@ -374,7 +383,7 @@ async function seedSessions(client, sessions, timeConfig, roomMap) {
         num_batches, batch_number, batch_label, group_name, group_index, department, semester,
         day_pattern, is_co_scheduled, co_schedule_id, co_schedule_group_size, co_schedule_partner_teachers,
         co_schedule_info, partner_instance_id, partner_group, capacity_info, raw_payload,
-        allow_room_conflicts
+        allow_room_conflicts, source_course_instance_key, partner_course_instance_key, section_index
       )
       VALUES (
         $1, $2, $3, $4, $5, $6,
@@ -384,14 +393,14 @@ async function seedSessions(client, sessions, timeConfig, roomMap) {
         $28, $29, $30, $31, $32, $33, $34,
         $35, $36, $37, $38, $39,
         $40, $41, $42, $43, $44,
-        $45
+        $45, $46, $47, $48
       )`,
       [
         `${scheduleType}:${index}`,
         scheduleType,
         sourceFile,
         index,
-        Number(row.course_instance_id),
+        baseInstanceId(row.course_instance_id),
         row.course_code || null,
         row.course_code_display || null,
         row.course_name || null,
@@ -427,11 +436,14 @@ async function seedSessions(client, sessions, timeConfig, roomMap) {
         toNullableInt(row.co_schedule_group_size),
         row.co_schedule_partner_teachers || null,
         row.co_schedule_info || null,
-        toNullableInt(row.partner_instance_id),
+        row.partner_instance_id ? baseInstanceId(row.partner_instance_id) : null,
         row.partner_group || null,
         row.capacity_info || null,
         row,
-        Boolean(room?.allowConflicts || BYPASS_ROOMS.has(row.room_number))
+        Boolean(room?.allowConflicts || BYPASS_ROOMS.has(row.room_number)),
+        String(row.course_instance_id),
+        row.partner_instance_id ? String(row.partner_instance_id) : null,
+        sectionIndex(row)
       ]
     );
   }
@@ -443,11 +455,10 @@ async function resolveImportedSlot(client, scheduleType, row, timeConfig) {
     if (configured) return configured;
   }
 
+  // The row's own time label wins; a bare index could silently move a class to another time.
   if (scheduleType === 'theory') {
-    const configuredByIndex = timeConfig.theorySlotsByIndex.get(toNullableInt(row.slot_index));
-    if (configuredByIndex) return configuredByIndex;
-
-    const configured = timeConfig.theorySlots.get(row.time_slot);
+    const configured = timeConfig.theorySlots.get(row.time_slot)
+      || (row.time_slot ? null : timeConfig.theorySlotsByIndex.get(toNullableInt(row.slot_index)));
     if (configured) return configured;
   }
 
@@ -475,6 +486,18 @@ async function resolveImportedSlot(client, scheduleType, row, timeConfig) {
     start: parsed.start,
     end: parsed.end
   };
+}
+
+function baseInstanceId(value) {
+  const match = String(value ?? '').match(/^(\d+)(?:__s\d+)?$/i);
+  if (!match) throw new Error(`Invalid course_instance_id: ${value}`);
+  return Number(match[1]);
+}
+
+function sectionIndex(row) {
+  if (!isSectionSemester(row.semester)) return null;
+  const match = String(row.course_instance_id).match(/__s(\d+)$/i);
+  return match ? Number(match[1]) : null;
 }
 
 function toBool(value) {

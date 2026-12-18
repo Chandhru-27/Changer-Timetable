@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { isSectionSemester } from './sections.js';
 import {
   Plus,
   AlertTriangle,
@@ -508,7 +509,7 @@ function ChangerApp({ authUser, onLogin, onLogout }) {
         (!filters.day || session.day === filters.day) &&
         (!filters.department || session.department === filters.department) &&
         (!filters.semester || String(session.semester) === filters.semester) &&
-        (String(filters.semester) === '3'
+        (isSectionSemester(filters.semester)
           ? (!filters.section || String(session.sectionIndex) === filters.section)
           : (!filters.group || session.groupName === filters.group)) &&
         (!filters.dayPattern || session.dayPattern === filters.dayPattern) &&
@@ -549,10 +550,10 @@ function ChangerApp({ authUser, onLogin, onLogout }) {
     };
   }, [sessions]);
 
-  const isSectionMode = filters.semester === '3';
+  const isSectionMode = isSectionSemester(filters.semester);
   const sectionOptions = useMemo(
-    () => getSectionsForDepartment(sessions, filters.department),
-    [sessions, filters.department]
+    () => getSectionsForDepartment(sessions, filters.department, filters.semester),
+    [sessions, filters.department, filters.semester]
   );
   const groupedSessions = useMemo(
     () => isSectionMode && filters.department
@@ -575,8 +576,8 @@ function ChangerApp({ authUser, onLogin, onLogout }) {
     [sessions, courseCatalog, createDraft?.department, createDraft?.semester, createDraft?.sectionIndex, createDraft?.scheduleType]
   );
   const createSections = useMemo(
-    () => createDraft ? getSectionsForDepartment(sessions, createDraft.department) : [],
-    [sessions, createDraft?.department]
+    () => createDraft ? getSectionsForDepartment(sessions, createDraft.department, createDraft.semester) : [],
+    [sessions, createDraft?.department, createDraft?.semester]
   );
   const createDays = useMemo(
     () => createDraft ? getAllowedDays(meta, createDraft.department) : meta?.days || [],
@@ -592,7 +593,7 @@ function ChangerApp({ authUser, onLogin, onLogout }) {
   );
 
   async function selectSession(session) {
-    if (Number(session.semester) === 3 && session.sectionIndex !== null && session.sectionIndex !== undefined && !filters.section) {
+    if (isSectionSemester(session.semester) && session.sectionIndex !== null && session.sectionIndex !== undefined && !filters.section) {
       setNotice({ type: 'error', text: 'Select a specific section before editing its sessions.' });
       return;
     }
@@ -1348,9 +1349,9 @@ function ExportModal({ value, departments, semesters, downloading, onChange, onC
             </label>
           </div>
 
-          {String(value.semester) === '3' && (
+          {isSectionSemester(value.semester) && (
             <div className="export-format-note">
-              Semester 3 uses the second-year CSV schema, including section, bundle, and lab batch fields.
+              This semester uses the section CSV schema, including section, bundle, and lab batch fields.
             </div>
           )}
 
@@ -1496,7 +1497,7 @@ function ScheduleTable({ sessions, meta, onSelect }) {
 function SessionBlock({ session, onSelect }) {
   const groupClass = getGroupClass(session.groupName);
   const batchText = formatBatchLabel(session);
-  const isSection = Number(session.semester) === 3 && session.sectionLabel;
+  const isSection = isSectionSemester(session.semester) && session.sectionLabel;
   const className = [
     'session-block',
     session.scheduleType === 'lab' ? 'lab-session' : 'theory-session',
@@ -1696,8 +1697,8 @@ function EditModal({ selected, draft, slots, rooms, teachers, saving, onChange, 
         <div className="modal-body">
           <div className="detail-grid">
             <Detail
-              label={Number(selected.semester) === 3 && selected.sectionLabel ? 'Section' : 'Group'}
-              value={Number(selected.semester) === 3 && selected.sectionLabel ? `Section ${selected.sectionLabel}` : selected.groupName || '-'}
+              label={isSectionSemester(selected.semester) && selected.sectionLabel ? 'Section' : 'Group'}
+              value={isSectionSemester(selected.semester) && selected.sectionLabel ? `Section ${selected.sectionLabel}` : selected.groupName || '-'}
             />
             <Detail label="Department" value={`${selected.department || '-'} S${selected.semester || '-'}`} />
             <Detail label="Version" value={draft.rowVersion} />
@@ -1788,7 +1789,7 @@ function EditModal({ selected, draft, slots, rooms, teachers, saving, onChange, 
             <span>Bypass effective student count capacity check</span>
           </label>
 
-          {Number(selected.semester) === 3 && (
+          {isSectionSemester(selected.semester) && (
             <div className={`section-overlap-control${sectionConflicts.length ? ' has-conflict' : ''}`}>
               <label className="check-row">
                 <input
@@ -1999,7 +2000,7 @@ function BalancedSplitModal({ wizard, saving, onChange, onClose, onConfirm }) {
 }
 
 function AddSessionModal({ draft, slots, rooms, teachers, days, departments, semesters, sections, courses, saving, onChange, onBatchChange, onClose, onSave }) {
-  const needsSection = String(draft.semester) === '3';
+  const needsSection = isSectionSemester(draft.semester);
   const canSave = draft.courseCode.trim() &&
     draft.courseName.trim() &&
     draft.department.trim() &&
@@ -2478,11 +2479,11 @@ function groupSessionsBySection(rows) {
     .map((section) => [`Section ${section.label}`, section.rows]);
 }
 
-function getSectionsForDepartment(rows, department) {
+function getSectionsForDepartment(rows, department, semester) {
   if (!department) return [];
   const sections = new Map();
   for (const session of rows) {
-    if (session.department !== department || Number(session.semester) !== 3) continue;
+    if (session.department !== department || Number(session.semester) !== Number(semester)) continue;
     if (session.sectionIndex === null || session.sectionIndex === undefined) continue;
     sections.set(Number(session.sectionIndex), session.sectionLabel || String(session.sectionIndex + 1));
   }
@@ -2516,7 +2517,7 @@ function groupCellSessions(sessions) {
 }
 
 function isPairedSectionSession(session) {
-  return Number(session?.semester) === 3 &&
+  return isSectionSemester(session?.semester) &&
     Boolean(session?.isCoScheduled) &&
     Boolean(session?.sectionLabel) &&
     Boolean(session?.sourceCourseInstanceId) &&
@@ -2630,7 +2631,7 @@ function getCoursesForSelection(rows, catalog, draft) {
     if (session.scheduleType !== draft.scheduleType) continue;
     if (draft.department && session.department !== draft.department) continue;
     if (draft.semester && String(session.semester) !== String(draft.semester)) continue;
-    if (String(draft.semester) === '3' && draft.sectionIndex !== '' &&
+    if (isSectionSemester(draft.semester) && draft.sectionIndex !== '' &&
       (session.sectionIndex === null || session.sectionIndex === undefined || Number(session.sectionIndex) !== Number(draft.sectionIndex))) continue;
     if (!session.courseCode || !session.courseName) continue;
 
@@ -2667,7 +2668,7 @@ function pickTeacherForCourse(teachers, rows, draft) {
         session.scheduleType === draft.scheduleType &&
         session.department === draft.department &&
         String(session.semester || '') === String(draft.semester || '') &&
-        (String(draft.semester) !== '3' || draft.sectionIndex === '' ||
+        (!isSectionSemester(draft.semester) || draft.sectionIndex === '' ||
           (session.sectionIndex !== null && session.sectionIndex !== undefined && Number(session.sectionIndex) === Number(draft.sectionIndex))) &&
         session.courseCode === draft.courseCode &&
         session.courseName === draft.courseName
@@ -2730,7 +2731,7 @@ function findBatchConflictSession(sessions, selected, draft, slots) {
     if (candidate.scheduleType !== 'lab' || getBatchNumber(candidate) !== targetBatch) return false;
     if (candidate.day !== draft.day || !rangesOverlap(candidate.startMinute, candidate.endMinute, targetStart, targetEnd)) return false;
     if (candidate.department !== selected.department || Number(candidate.semester) !== Number(selected.semester)) return false;
-    if (Number(selected.semester) === 3) {
+    if (isSectionSemester(selected.semester)) {
       return candidate.sectionIndex !== null && Number(candidate.sectionIndex) === Number(selected.sectionIndex);
     }
     return Boolean(selected.groupName) && candidate.groupName === selected.groupName;
@@ -2738,7 +2739,7 @@ function findBatchConflictSession(sessions, selected, draft, slots) {
 }
 
 function findSectionConflictSessions(sessions, selected, draft, slots) {
-  if (!selected || !draft || Number(selected.semester) !== 3 || selected.sectionIndex === null || selected.sectionIndex === undefined) return [];
+  if (!selected || !draft || !isSectionSemester(selected.semester) || selected.sectionIndex === null || selected.sectionIndex === undefined) return [];
   const slot = slots.find((entry) => entry.slot_key === draft.slotKey);
   if (!slot) return [];
   const excludedIds = new Set([draft.id, draft.pairedSessionId].filter(Boolean).map(Number));
@@ -2746,7 +2747,7 @@ function findSectionConflictSessions(sessions, selected, draft, slots) {
 
   return sessions.filter((candidate) => {
     if (excludedIds.has(Number(candidate.id))) return false;
-    if (candidate.department !== selected.department || Number(candidate.semester) !== 3) return false;
+    if (candidate.department !== selected.department || Number(candidate.semester) !== Number(selected.semester)) return false;
     if (candidate.sectionIndex === null || candidate.sectionIndex === undefined) return false;
     if (Number(candidate.sectionIndex) !== Number(selected.sectionIndex) || candidate.day !== draft.day) return false;
     if (!rangesOverlap(candidate.startMinute, candidate.endMinute, slot.start_minute, slot.end_minute)) return false;

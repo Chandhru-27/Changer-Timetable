@@ -1,3 +1,4 @@
+import { isSectionSemester } from './section.js';
 import {
   buildResourceKeys,
   compareLabBatches,
@@ -276,8 +277,8 @@ async function hasUnresolvedSectionOverlap(client, overlap) {
   return affected.some((left) => conflicts.some((right) =>
     left.status === 'active' &&
     right.status === 'active' &&
-    Number(left.semester) === 3 &&
-    Number(right.semester) === 3 &&
+    isSectionSemester(left.semester) &&
+    Number(right.semester) === Number(left.semester) &&
     left.department === right.department &&
     Number(left.section_index) === Number(right.section_index) &&
     left.day === right.day &&

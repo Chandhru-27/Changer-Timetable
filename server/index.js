@@ -24,7 +24,9 @@ import {
   getSourceCourseInstanceKey,
   isPairedSectionSession,
   isReciprocalPairedOccurrence,
-  resolveManualSectionIndex
+  resolveManualSectionIndex,
+  isSectionSemester,
+  SECTION_SEMESTERS_SQL
 } from './section.js';
 import { normalizeDay } from './time.js';
 import { createAuthRouter, requireAuth } from './auth.js';
@@ -1055,24 +1057,24 @@ app.post('/api/sessions', adminOnly, async (req, res, next) => {
 
       const groupName = payload.groupName || null;
       let inferredSectionIndex = null;
-      if (Number(payload.semester) === 3 && payload.sectionIndex == null && groupName) {
+      if (isSectionSemester(payload.semester) && payload.sectionIndex == null && groupName) {
         const sectionRows = await client.query(
           `SELECT DISTINCT section_index
            FROM sessions
            WHERE status = 'active'
-             AND semester = 3
+             AND semester = $3
              AND department = $1
              AND group_name = $2
              AND section_index IS NOT NULL
            ORDER BY section_index
            LIMIT 2`,
-          [payload.department, groupName]
+          [payload.department, groupName, Number(payload.semester)]
         );
         if (sectionRows.rowCount === 1) inferredSectionIndex = sectionRows.rows[0].section_index;
       }
       const sectionIndex = resolveManualSectionIndex(payload, inferredSectionIndex);
-      if (Number(payload.semester) === 3 && sectionIndex === null) {
-        throw new HttpError(400, 'Select a section before adding a Semester 3 session.');
+      if (isSectionSemester(payload.semester) && sectionIndex === null) {
+        throw new HttpError(400, 'Select a section before adding a session for this semester.');
       }
       if (groupName) {
         await client.query(
@@ -2197,7 +2199,7 @@ async function findPairedOccurrence(clientOrPool, session, forUpdate = false) {
     `${sessionSelectSql()}
      WHERE s.status = 'active'
        AND s.id <> $1
-       AND s.semester = 3
+       AND s.semester = $8
        AND s.department = $2
        AND s.is_co_scheduled = true
        AND coalesce(s.source_course_instance_key, s.raw_payload->>'course_instance_id', s.course_instance_id::text) = $3
@@ -2208,7 +2210,7 @@ async function findPairedOccurrence(clientOrPool, session, forUpdate = false) {
      ORDER BY s.id
      LIMIT 1
      ${forUpdate ? 'FOR UPDATE OF s' : ''}`,
-    [session.id, session.department, partnerKey, sourceKey, session.day, session.start_minute, session.end_minute]
+    [session.id, session.department, partnerKey, sourceKey, session.day, session.start_minute, session.end_minute, Number(session.semester)]
   );
   return result.rows[0] || null;
 }
@@ -2219,7 +2221,7 @@ async function getBalancedSplitContext(clientOrPool, sessionId) {
   const selected = selectedResult.rows[0];
   if (selected.status !== 'active') throw new HttpError(409, 'This session is no longer active.');
   if (!isPairedSectionSession(selected)) {
-    throw new HttpError(409, 'Only active Semester 3 paired 25 + 25 sessions can be split.');
+    throw new HttpError(409, 'Only active section-based paired 25 + 25 sessions can be split.');
   }
 
   const sourceKey = getSourceCourseInstanceKey(selected);
@@ -2228,7 +2230,7 @@ async function getBalancedSplitContext(clientOrPool, sessionId) {
   const pairRows = await clientOrPool.query(
     `${sessionSelectSql()}
      WHERE s.status = 'active'
-       AND s.semester = 3
+       AND s.semester = $5
        AND s.department = $1
        AND s.section_index = $2
        AND s.is_co_scheduled = true
@@ -2237,7 +2239,7 @@ async function getBalancedSplitContext(clientOrPool, sessionId) {
          OR (s.source_course_instance_key = $4 AND s.partner_course_instance_key = $3)
        )
      ORDER BY coalesce(wd.day_order, 99), s.start_minute, s.id`,
-    [selected.department, sectionIndex, sourceKey, partnerKey]
+    [selected.department, sectionIndex, sourceKey, partnerKey, Number(selected.semester)]
   );
   const occurrences = groupReciprocalOccurrences(pairRows.rows);
   const current = occurrences.find((occurrence) => occurrence.some((row) => Number(row.id) === Number(sessionId)));
@@ -2384,8 +2386,8 @@ function formatCourseCodeDisplay(scheduleType, courseCode, session = {}) {
 
 function excludeIntentionalPairedRoomOverlap(leftAlias, rightAlias) {
   return `AND NOT (
-    ${leftAlias}.semester = 3
-    AND ${rightAlias}.semester = 3
+    ${leftAlias}.semester IN (${SECTION_SEMESTERS_SQL})
+    AND ${rightAlias}.semester = ${leftAlias}.semester
     AND ${leftAlias}.department = ${rightAlias}.department
     AND ${leftAlias}.section_index = ${rightAlias}.section_index
     AND ${leftAlias}.section_index IS NOT NULL
@@ -2469,8 +2471,8 @@ async function getConflicts(limit) {
        JOIN sessions s2 ON s1.id < s2.id
          AND s1.status = 'active'
          AND s2.status = 'active'
-         AND s1.semester = 3
-         AND s2.semester = 3
+         AND s1.semester IN (${SECTION_SEMESTERS_SQL})
+         AND s2.semester = s1.semester
          AND s1.department = s2.department
          AND s1.section_index = s2.section_index
          AND s1.section_index IS NOT NULL
@@ -2491,7 +2493,7 @@ async function getConflicts(limit) {
        AND s.capacity IS NOT NULL
        AND s.allow_capacity_override = false
        AND CASE
-         WHEN s.semester = 3 AND s.is_co_scheduled AND s.partner_course_instance_key IS NOT NULL
+         WHEN s.semester IN (${SECTION_SEMESTERS_SQL}) AND s.is_co_scheduled AND s.partner_course_instance_key IS NOT NULL
            THEN ceil(coalesce(s.student_count, 0)::numeric / 2)
          WHEN s.is_batched THEN ceil(coalesce(s.student_count, 0)::numeric / greatest(coalesce(s.num_batches, 2), 1))
          ELSE coalesce(s.student_count, 0)
@@ -2527,7 +2529,7 @@ async function getConflictCounts(client = pool) {
         ${excludeApprovedDbmsOopsOverlap('s1', 's2')}) AS room,
        (SELECT count(*)::int FROM sessions s1 JOIN sessions s2 ON s1.id < s2.id
         AND s1.status = 'active' AND s2.status = 'active'
-        AND s1.semester = 3 AND s2.semester = 3
+        AND s1.semester IN (${SECTION_SEMESTERS_SQL}) AND s2.semester = s1.semester
         AND s1.department = s2.department
         AND s1.section_index = s2.section_index AND s1.section_index IS NOT NULL
         AND s1.day = s2.day
@@ -2536,7 +2538,7 @@ async function getConflictCounts(client = pool) {
        (SELECT count(*)::int FROM sessions s
         WHERE s.status = 'active' AND s.capacity IS NOT NULL AND s.allow_capacity_override = false
           AND CASE
-          WHEN s.semester = 3 AND s.is_co_scheduled AND s.partner_course_instance_key IS NOT NULL
+          WHEN s.semester IN (${SECTION_SEMESTERS_SQL}) AND s.is_co_scheduled AND s.partner_course_instance_key IS NOT NULL
             THEN ceil(coalesce(s.student_count, 0)::numeric / 2)
           WHEN s.is_batched THEN ceil(coalesce(s.student_count, 0)::numeric / greatest(coalesce(s.num_batches, 2), 1))
         ELSE coalesce(s.student_count, 0)

@@ -1,3 +1,5 @@
+import { isSectionSemester } from './sections.js';
+
 export function filtersForVisibleSession(filters, session) {
   const next = { ...filters };
   if (next.type && next.type !== session.scheduleType) next.type = session.scheduleType || '';
@@ -5,7 +7,7 @@ export function filtersForVisibleSession(filters, session) {
   if (next.department && next.department !== session.department) next.department = session.department || '';
   if (next.semester && String(next.semester) !== String(session.semester || '')) next.semester = String(session.semester || '');
 
-  if (Number(session.semester) === 3) {
+  if (isSectionSemester(session.semester)) {
     if (next.section && String(session.sectionIndex) !== String(next.section)) {
       next.section = session.sectionIndex === null || session.sectionIndex === undefined ? '' : String(session.sectionIndex);
     }
