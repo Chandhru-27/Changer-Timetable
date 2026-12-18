@@ -681,7 +681,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21084,
     "course_code": "EC23632",
@@ -715,7 +715,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21085,
     "course_code": "EC23632",
@@ -749,7 +749,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21086,
     "course_code": "EC23632",
@@ -783,7 +783,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21087,
     "course_code": "EC23632",
@@ -1225,7 +1225,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21090,
     "course_code": "EC23633",
@@ -1259,7 +1259,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21091,
     "course_code": "EC23633",
@@ -1293,7 +1293,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21094,
     "course_code": "EC23633",
@@ -1327,7 +1327,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21095,
     "course_code": "EC23633",
@@ -3469,7 +3469,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21096,
     "course_code": "GE23627",
@@ -3503,7 +3503,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21097,
     "course_code": "GE23627",
@@ -3537,7 +3537,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21098,
     "course_code": "GE23627",
@@ -3571,7 +3571,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21099,
     "course_code": "GE23627",
@@ -3605,7 +3605,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21100,
     "course_code": "GE23627",
@@ -3639,7 +3639,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21101,
     "course_code": "GE23627",
@@ -6087,7 +6087,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21124,
     "course_code": "CS23512",
@@ -6121,7 +6121,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21126,
     "course_code": "CS23512",
@@ -6155,7 +6155,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21136,
     "course_code": "GE23627",
@@ -6189,7 +6189,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21137,
     "course_code": "GE23627",
@@ -6223,7 +6223,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21194,
     "course_code": "CS23512",
@@ -7753,7 +7753,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21198,
     "course_code": "IT27PE62",
@@ -9079,7 +9079,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20875,
     "course_code": "AD23632",
@@ -9113,7 +9113,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20876,
     "course_code": "AD23632",
@@ -9147,7 +9147,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20877,
     "course_code": "AD23632",
@@ -9181,7 +9181,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20878,
     "course_code": "AD23632",
@@ -9215,7 +9215,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20879,
     "course_code": "AD23632",
@@ -9419,7 +9419,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20875,
     "course_code": "AD23632",
@@ -9453,7 +9453,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20876,
     "course_code": "AD23632",
@@ -9487,7 +9487,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20877,
     "course_code": "AD23632",
@@ -9521,7 +9521,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20878,
     "course_code": "AD23632",
@@ -9555,7 +9555,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20879,
     "course_code": "AD23632",
@@ -10099,7 +10099,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20870,
     "course_code": "AD23631",
@@ -10133,7 +10133,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20871,
     "course_code": "AD23631",
@@ -10167,7 +10167,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20872,
     "course_code": "AD23631",
@@ -10201,7 +10201,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20873,
     "course_code": "AD23631",
@@ -10235,7 +10235,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20874,
     "course_code": "AD23631",
@@ -10915,7 +10915,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20895,
     "course_code": "AD23633",
@@ -10949,7 +10949,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20896,
     "course_code": "AD23633",
@@ -10983,7 +10983,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20897,
     "course_code": "AD23633",
@@ -11017,7 +11017,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20898,
     "course_code": "AD23633",
@@ -12547,7 +12547,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20900,
     "course_code": "AI23611",
@@ -12581,7 +12581,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20901,
     "course_code": "AI23611",
@@ -12615,7 +12615,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20916,
     "course_code": "GE23627",
@@ -12649,7 +12649,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21171,
     "course_code": "AI23611",
@@ -13227,7 +13227,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20899,
     "course_code": "AI23611",
@@ -13261,7 +13261,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20914,
     "course_code": "GE23627",
@@ -13295,7 +13295,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20915,
     "course_code": "GE23627",
@@ -13329,7 +13329,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20917,
     "course_code": "GE23627",
@@ -14009,7 +14009,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20937,
     "course_code": "BT23611",
@@ -14043,7 +14043,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20958,
     "course_code": "GE23627",
@@ -14077,7 +14077,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20959,
     "course_code": "GE23627",
@@ -14417,7 +14417,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20941,
     "course_code": "BT23612",
@@ -14451,7 +14451,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20942,
     "course_code": "BT23612",
@@ -14485,7 +14485,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20957,
     "course_code": "GE23627",
@@ -14621,7 +14621,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20938,
     "course_code": "BT23611",
@@ -14655,7 +14655,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20939,
     "course_code": "BT23611",
@@ -14689,7 +14689,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20940,
     "course_code": "BT23612",
@@ -15335,7 +15335,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20953,
     "course_code": "BT27PE62",
@@ -16083,7 +16083,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21038,
     "course_code": "AI23331",
@@ -16117,7 +16117,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21039,
     "course_code": "AI23331",
@@ -16899,7 +16899,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21040,
     "course_code": "CR23611",
@@ -16933,7 +16933,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21041,
     "course_code": "CR23611",
@@ -16967,7 +16967,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21050,
     "course_code": "GE23627",
@@ -17001,7 +17001,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21051,
     "course_code": "GE23627",
@@ -17511,7 +17511,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20981,
     "course_code": "CB23632",
@@ -17545,7 +17545,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20982,
     "course_code": "CB23632",
@@ -18565,7 +18565,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20988,
     "course_code": "HS23621",
@@ -18599,7 +18599,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21174,
     "course_code": "BA23611",
@@ -18871,7 +18871,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20985,
     "course_code": "CSBS27PE61",
@@ -18905,7 +18905,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20986,
     "course_code": "CSBS27PE61",
@@ -19109,7 +19109,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21062,
     "course_code": "EE23631",
@@ -19211,7 +19211,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 280002,
     "course_code": "EE23631",
@@ -19619,7 +19619,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21056,
     "course_code": "EE23613",
@@ -19653,7 +19653,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21057,
     "course_code": "EE23613",
@@ -20095,7 +20095,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21063,
     "course_code": "EEE27PE61",
@@ -20129,7 +20129,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21064,
     "course_code": "EEE27PE61",
@@ -20333,7 +20333,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21065,
     "course_code": "EEE27PE62",
@@ -20605,7 +20605,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20923,
     "course_code": "BM23611",
@@ -20639,7 +20639,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20935,
     "course_code": "GE23627",
@@ -21183,7 +21183,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20925,
     "course_code": "BM23612",
@@ -21217,7 +21217,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20936,
     "course_code": "GE23627",
@@ -21421,7 +21421,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20925,
     "course_code": "BM23612",
@@ -21455,7 +21455,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20936,
     "course_code": "GE23627",
@@ -21489,7 +21489,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20933,
     "course_code": "BME27PE61",
@@ -21557,7 +21557,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20933,
     "course_code": "BME27PE61",
@@ -21965,7 +21965,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21154,
     "course_code": "ME23631",
@@ -21999,7 +21999,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21155,
     "course_code": "ME23631",
@@ -22985,7 +22985,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21156,
     "course_code": "MECH27PE61",
@@ -23121,7 +23121,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21158,
     "course_code": "MECH27PE63",
@@ -23291,7 +23291,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21114,
     "course_code": "GE23627",
@@ -23427,7 +23427,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21103,
     "course_code": "FT23602",
@@ -23699,7 +23699,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21104,
     "course_code": "FT23603",
@@ -24311,7 +24311,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20864,
     "course_code": "AE23611",
@@ -24379,7 +24379,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20864,
     "course_code": "AE23611",
@@ -24753,7 +24753,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20868,
     "course_code": "AERO27PE62",
@@ -24787,7 +24787,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21163,
     "course_code": "MT23631",
@@ -24855,7 +24855,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21163,
     "course_code": "MT23631",
@@ -25127,7 +25127,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21162,
     "course_code": "MT23612",
@@ -25535,7 +25535,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21168,
     "course_code": "RO23633",
@@ -25977,7 +25977,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21166,
     "course_code": "ME23612",
@@ -26045,7 +26045,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21165,
     "course_code": "GE23627",
@@ -26351,7 +26351,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20920,
     "course_code": "AT23633",
@@ -26385,7 +26385,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20919,
     "course_code": "AT23632",
@@ -26725,7 +26725,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20918,
     "course_code": "AT23631",
@@ -27371,7 +27371,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20964,
     "course_code": "CH23612",
@@ -27575,7 +27575,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20972,
     "course_code": "CE23612",
@@ -27915,7 +27915,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20975,
     "course_code": "GE23627",
@@ -28119,7 +28119,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20971,
     "course_code": "CE23611",
@@ -28289,7 +28289,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10736__s0",
     "course_code": "EE23411",
@@ -28493,7 +28493,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10738__s0",
     "course_code": "EE23412",
@@ -28969,7 +28969,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10739__s1",
     "course_code": "EE23412",
@@ -29037,7 +29037,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10739__s1",
     "course_code": "EE23412",
@@ -29445,7 +29445,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20989,
     "course_code": "AI23331",
@@ -29649,7 +29649,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 20994,
     "course_code": "CD23632",
@@ -31247,7 +31247,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21029,
     "course_code": "CS23632",
@@ -31281,7 +31281,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21036,
     "course_code": "CS23633",
@@ -31315,7 +31315,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21037,
     "course_code": "CS23633",
@@ -31349,7 +31349,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21187,
     "course_code": "CS23632",
@@ -32097,7 +32097,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21036,
     "course_code": "CS23633",
@@ -33253,7 +33253,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21004,
     "course_code": "AI23331",
@@ -33287,7 +33287,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21006,
     "course_code": "AI23331",
@@ -33321,7 +33321,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21030,
     "course_code": "CS23633",
@@ -33355,7 +33355,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21034,
     "course_code": "CS23633",
@@ -33389,7 +33389,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21035,
     "course_code": "CS23633",
@@ -33423,7 +33423,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21178,
     "course_code": "AI23331",
@@ -33457,7 +33457,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21179,
     "course_code": "AI23331",
@@ -33491,7 +33491,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21191,
     "course_code": "CS23633",
@@ -34341,7 +34341,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21024,
     "course_code": "CS23632",
@@ -34375,7 +34375,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21026,
     "course_code": "CS23632",
@@ -34409,7 +34409,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21027,
     "course_code": "CS23632",
@@ -34443,7 +34443,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": 21188,
     "course_code": "CS23632",
@@ -35361,7 +35361,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "225__s0",
     "course_code": "GE23111",
@@ -35939,7 +35939,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "235__s10",
     "course_code": "GE23111",
@@ -36041,7 +36041,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "268__s10",
     "course_code": "HS23221",
@@ -36755,7 +36755,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "284__s11",
     "course_code": "MA23213",
@@ -37299,7 +37299,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "285__s12",
     "course_code": "MA23213",
@@ -38353,7 +38353,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "272__s14",
     "course_code": "HS23221",
@@ -38727,7 +38727,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "222__s15",
     "course_code": "EC23232",
@@ -38829,7 +38829,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "240__s15",
     "course_code": "GE23111",
@@ -39577,7 +39577,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "547__s16",
     "course_code": "MA23213",
@@ -39985,7 +39985,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "242__s17",
     "course_code": "GE23111",
@@ -40223,7 +40223,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "548__s17",
     "course_code": "MA23213",
@@ -40427,7 +40427,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "208__s1",
     "course_code": "EC23232",
@@ -40869,7 +40869,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "274__s1",
     "course_code": "MA23213",
@@ -41141,7 +41141,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "227__s2",
     "course_code": "GE23111",
@@ -41243,7 +41243,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "260__s2",
     "course_code": "HS23221",
@@ -41821,7 +41821,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "261__s3",
     "course_code": "HS23221",
@@ -42977,7 +42977,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "263__s5",
     "course_code": "HS23221",
@@ -43453,7 +43453,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "231__s6",
     "course_code": "GE23111",
@@ -43555,7 +43555,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "264__s6",
     "course_code": "HS23221",
@@ -43929,7 +43929,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "214__s7",
     "course_code": "EC23232",
@@ -44133,7 +44133,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "265__s7",
     "course_code": "HS23221",
@@ -44609,7 +44609,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "233__s8",
     "course_code": "GE23111",
@@ -44813,7 +44813,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "281__s8",
     "course_code": "MA23213",
@@ -45187,7 +45187,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "234__s9",
     "course_code": "GE23111",
@@ -45629,7 +45629,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "355__s0",
     "course_code": "EE23132",
@@ -45901,7 +45901,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "396__s0",
     "course_code": "MA23212",
@@ -45935,7 +45935,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "396__s0",
     "course_code": "MA23212",
@@ -46241,7 +46241,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "365__s10",
     "course_code": "EE23132",
@@ -46309,7 +46309,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "365__s10",
     "course_code": "EE23132",
@@ -47091,7 +47091,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "565__s11",
     "course_code": "HS23221",
@@ -47159,7 +47159,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "407__s11",
     "course_code": "MA23212",
@@ -47805,7 +47805,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "408__s12",
     "course_code": "MA23212",
@@ -47873,7 +47873,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "408__s12",
     "course_code": "MA23212",
@@ -47941,7 +47941,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "408__s12",
     "course_code": "MA23212",
@@ -48757,7 +48757,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "423__s1",
     "course_code": "PH23232",
@@ -49539,7 +49539,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "358__s3",
     "course_code": "EE23132",
@@ -49981,7 +49981,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "425__s3",
     "course_code": "PH23232",
@@ -50015,7 +50015,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "425__s3",
     "course_code": "PH23232",
@@ -50389,7 +50389,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "400__s4",
     "course_code": "MA23212",
@@ -50491,7 +50491,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "400__s4",
     "course_code": "MA23212",
@@ -51035,7 +51035,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "401__s5",
     "course_code": "MA23212",
@@ -51205,7 +51205,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "414__s5",
     "course_code": "MC23112",
@@ -51613,7 +51613,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "391__s6",
     "course_code": "HS23221",
@@ -51817,7 +51817,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "402__s6",
     "course_code": "MA23212",
@@ -51919,7 +51919,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "428__s6",
     "course_code": "PH23232",
@@ -52429,7 +52429,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "403__s7",
     "course_code": "MA23212",
@@ -52701,7 +52701,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "363__s8",
     "course_code": "EE23132",
@@ -53075,7 +53075,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "404__s8",
     "course_code": "MA23212",
@@ -53143,7 +53143,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "417__s8",
     "course_code": "MC23112",
@@ -53619,7 +53619,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "405__s9",
     "course_code": "MA23212",
@@ -54197,7 +54197,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10762__s0",
     "course_code": "EC23412",
@@ -54265,7 +54265,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10770__s0",
     "course_code": "EC23413",
@@ -55149,7 +55149,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10779__s1",
     "course_code": "EC23431",
@@ -55217,7 +55217,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10787__s1",
     "course_code": "MA23436",
@@ -55693,7 +55693,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10772__s2",
     "course_code": "EC23413",
@@ -55795,7 +55795,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10780__s2",
     "course_code": "EC23431",
@@ -55897,7 +55897,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10788__s2",
     "course_code": "MA23436",
@@ -56339,7 +56339,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10773__s3",
     "course_code": "EC23413",
@@ -56407,7 +56407,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10773__s3",
     "course_code": "EC23413",
@@ -56645,7 +56645,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10789__s3",
     "course_code": "MA23436",
@@ -56883,7 +56883,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10766__s4",
     "course_code": "EC23412",
@@ -57291,7 +57291,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10790__s4",
     "course_code": "MA23436",
@@ -57665,7 +57665,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10775__s5",
     "course_code": "EC23413",
@@ -57733,7 +57733,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10775__s5",
     "course_code": "EC23413",
@@ -57869,7 +57869,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10783__s5",
     "course_code": "EC23431",
@@ -58243,7 +58243,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10768__s6",
     "course_code": "EC23412",
@@ -58651,7 +58651,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10792__s6",
     "course_code": "MA23436",
@@ -58923,7 +58923,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10769__s7",
     "course_code": "EC23412",
@@ -59297,7 +59297,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10793__s7",
     "course_code": "MA23436",
@@ -59399,7 +59399,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10793__s7",
     "course_code": "MA23436",
@@ -59501,7 +59501,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "452__s0",
     "course_code": "EC23331",
@@ -59637,7 +59637,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "465__s0",
     "course_code": "HS23221",
@@ -60113,7 +60113,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "453__s1",
     "course_code": "EC23331",
@@ -60249,7 +60249,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "461__s1",
     "course_code": "GE23217",
@@ -60895,7 +60895,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "462__s2",
     "course_code": "GE23217",
@@ -61439,7 +61439,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "455__s3",
     "course_code": "EC23331",
@@ -61575,7 +61575,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "468__s3",
     "course_code": "HS23221",
@@ -62323,7 +62323,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "474__s4",
     "course_code": "MA23213",
@@ -62459,7 +62459,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "479__s4",
     "course_code": "MC23111",
@@ -62833,7 +62833,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10722__s0",
     "course_code": "CS23331",
@@ -62901,7 +62901,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10722__s0",
     "course_code": "CS23331",
@@ -63105,7 +63105,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10720__s1",
     "course_code": "CR23431",
@@ -63581,7 +63581,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10721__s2",
     "course_code": "CR23431",
@@ -63751,7 +63751,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10733__s2",
     "course_code": "MA23435",
@@ -64091,7 +64091,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "436__s0",
     "course_code": "FT23201",
@@ -64465,7 +64465,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "443__s0",
     "course_code": "MA23212",
@@ -64601,7 +64601,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "445__s0",
     "course_code": "PH23231",
@@ -64907,7 +64907,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "487__s0",
     "course_code": "EE23132",
@@ -64975,7 +64975,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "487__s0",
     "course_code": "EE23132",
@@ -65009,7 +65009,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "489__s0",
     "course_code": "GE23117",
@@ -65893,7 +65893,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "583__s1",
     "course_code": "GE23117",
@@ -66029,7 +66029,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "491__s1",
     "course_code": "GE23211",
@@ -66199,7 +66199,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "585__s1",
     "course_code": "HS23221",
@@ -66607,7 +66607,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "147__s0",
     "course_code": "CY23233",
@@ -66675,7 +66675,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "148__s0",
     "course_code": "EE23133",
@@ -67355,7 +67355,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "88__s0",
     "course_code": "CY23233",
@@ -67525,7 +67525,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "89__s0",
     "course_code": "EE23133",
@@ -67661,7 +67661,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "90__s0",
     "course_code": "GE23117",
@@ -68579,7 +68579,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "142__s0",
     "course_code": "HS23221",
@@ -69327,7 +69327,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "44__s0",
     "course_code": "IT23231",
@@ -69565,7 +69565,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "25__s1",
     "course_code": "GE23111",
@@ -69769,7 +69769,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "45__s1",
     "course_code": "IT23231",
@@ -70007,7 +70007,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "52__s1",
     "course_code": "MA23214",
@@ -70177,7 +70177,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "40__s2",
     "course_code": "HS23221",
@@ -70483,7 +70483,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "53__s2",
     "course_code": "MA23214",
@@ -70687,7 +70687,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "41__s3",
     "course_code": "HS23221",
@@ -71265,7 +71265,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "48__s4",
     "course_code": "IT23231",
@@ -71503,7 +71503,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "55__s4",
     "course_code": "MA23214",
@@ -71945,7 +71945,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "56__s5",
     "course_code": "MA23214",
@@ -72013,7 +72013,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "56__s5",
     "course_code": "MA23214",
@@ -72319,7 +72319,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "50__s6",
     "course_code": "IT23231",
@@ -72523,7 +72523,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "57__s6",
     "course_code": "MA23214",
@@ -72591,7 +72591,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10588__s0",
     "course_code": "BM23411",
@@ -72727,7 +72727,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10590__s0",
     "course_code": "BM23412",
@@ -72761,7 +72761,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10590__s0",
     "course_code": "BM23412",
@@ -72999,7 +72999,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10603__s0",
     "course_code": "BME27OE41",
@@ -73339,7 +73339,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10589__s1",
     "course_code": "BM23411",
@@ -73713,7 +73713,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10866__s1",
     "course_code": "BME27OE41",
@@ -73849,7 +73849,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10600__s1",
     "course_code": "MA23436",
@@ -73917,7 +73917,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10600__s1",
     "course_code": "MA23436",
@@ -74427,7 +74427,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "84__s0",
     "course_code": "MA23214",
@@ -74461,7 +74461,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "84__s0",
     "course_code": "MA23214",
@@ -74665,7 +74665,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "77__s1",
     "course_code": "HS23221",
@@ -74971,7 +74971,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "85__s1",
     "course_code": "MA23214",
@@ -75481,7 +75481,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "86__s2",
     "course_code": "MA23214",
@@ -75583,7 +75583,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "69__s3",
     "course_code": "GE23111",
@@ -76229,7 +76229,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "315__s0",
     "course_code": "GE23111",
@@ -76671,7 +76671,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "313__s1",
     "course_code": "EC23232",
@@ -76977,7 +76977,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "324__s1",
     "course_code": "MA23213",
@@ -77215,7 +77215,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "314__s2",
     "course_code": "EC23232",
@@ -77997,7 +77997,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10797__s0",
     "course_code": "FT23402",
@@ -78133,7 +78133,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10798__s0",
     "course_code": "FT23403",
@@ -78201,7 +78201,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10799__s0",
     "course_code": "FT23404",
@@ -78745,7 +78745,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10832__s0",
     "course_code": "ME23412",
@@ -78847,7 +78847,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10838__s0",
     "course_code": "ME23431",
@@ -79085,7 +79085,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10842__s0",
     "course_code": "ME23433",
@@ -79425,7 +79425,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10833__s1",
     "course_code": "ME23412",
@@ -79527,7 +79527,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10839__s1",
     "course_code": "ME23431",
@@ -79629,7 +79629,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10841__s1",
     "course_code": "ME23432",
@@ -79935,7 +79935,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10678__s0",
     "course_code": "CS23432",
@@ -80037,7 +80037,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10658__s0",
     "course_code": "CSE27PE4X",
@@ -80207,7 +80207,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10694__s0",
     "course_code": "GE23627",
@@ -80547,7 +80547,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10703__s10",
     "course_code": "GE23627",
@@ -80615,7 +80615,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10703__s10",
     "course_code": "GE23627",
@@ -81159,7 +81159,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10717__s11",
     "course_code": "MA23435",
@@ -81227,7 +81227,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10717__s11",
     "course_code": "MA23435",
@@ -81329,7 +81329,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10687__s12",
     "course_code": "CS23432",
@@ -81499,7 +81499,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10705__s12",
     "course_code": "GE23627",
@@ -81907,7 +81907,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10659__s1",
     "course_code": "CSE27PE4X",
@@ -81975,7 +81975,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10875__s1",
     "course_code": "GE23627",
@@ -82621,7 +82621,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10708__s2",
     "course_code": "MA23435",
@@ -82995,7 +82995,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10696__s3",
     "course_code": "GE23627",
@@ -83403,7 +83403,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10697__s4",
     "course_code": "GE23627",
@@ -83471,7 +83471,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10697__s4",
     "course_code": "GE23627",
@@ -83811,7 +83811,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10868__s5",
     "course_code": "CSE27PE4X",
@@ -84355,7 +84355,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10699__s6",
     "course_code": "GE23627",
@@ -84423,7 +84423,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10699__s6",
     "course_code": "GE23627",
@@ -84491,7 +84491,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10712__s6",
     "course_code": "MA23435",
@@ -84627,7 +84627,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10683__s7",
     "course_code": "CS23432",
@@ -84831,7 +84831,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10700__s7",
     "course_code": "GE23627",
@@ -85307,7 +85307,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10701__s8",
     "course_code": "GE23627",
@@ -85375,7 +85375,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10701__s8",
     "course_code": "GE23627",
@@ -85613,7 +85613,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10685__s9",
     "course_code": "CS23432",
@@ -86327,7 +86327,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10550__s0",
     "course_code": "CS23432",
@@ -86395,7 +86395,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10550__s0",
     "course_code": "CS23432",
@@ -87483,7 +87483,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10552__s2",
     "course_code": "CS23432",
@@ -87551,7 +87551,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10552__s2",
     "course_code": "CS23432",
@@ -88197,7 +88197,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10559__s3",
     "course_code": "MA23434",
@@ -88741,7 +88741,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10554__s4",
     "course_code": "CS23432",
@@ -88911,7 +88911,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10532__s5",
     "course_code": "AD23431",
@@ -89285,7 +89285,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10555__s5",
     "course_code": "CS23432",
@@ -89557,7 +89557,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10812__s0",
     "course_code": "CS23432",
@@ -90373,7 +90373,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10826__s1",
     "course_code": "MA23435",
@@ -90645,7 +90645,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10819__s2",
     "course_code": "GE23411",
@@ -90815,7 +90815,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10823__s2",
     "course_code": "IT23431",
@@ -91461,7 +91461,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10828__s3",
     "course_code": "MA23435",
@@ -91835,7 +91835,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10877__s4",
     "course_code": "IT23431",
@@ -92481,7 +92481,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10578__s0",
     "course_code": "MA23434",
@@ -92855,7 +92855,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10579__s1",
     "course_code": "MA23434",
@@ -93671,7 +93671,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10577__s3",
     "course_code": "CS23432",
@@ -93739,7 +93739,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10577__s3",
     "course_code": "CS23432",
@@ -94011,7 +94011,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10604__s0",
     "course_code": "BT23411",
@@ -94861,7 +94861,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10867__s1",
     "course_code": "BT23413",
@@ -95779,7 +95779,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10614__s2",
     "course_code": "BT23414",
@@ -96561,7 +96561,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "107__s0",
     "course_code": "ME23211",
@@ -96663,7 +96663,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "107__s0",
     "course_code": "ME23211",
@@ -96765,7 +96765,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "109__s0",
     "course_code": "PH23231",
@@ -97037,7 +97037,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "525__s1",
     "course_code": "CS23232",
@@ -97615,7 +97615,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "110__s1",
     "course_code": "PH23231",
@@ -97989,7 +97989,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "502__s0",
     "course_code": "GE23131",
@@ -98023,7 +98023,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "504__s0",
     "course_code": "HS23221",
@@ -98431,7 +98431,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "512__s0",
     "course_code": "PH23131",
@@ -98703,7 +98703,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "501__s1",
     "course_code": "GE23117",
@@ -99451,7 +99451,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "156__s0",
     "course_code": "BA23217",
@@ -99689,7 +99689,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "163__s0",
     "course_code": "HS23223",
@@ -99791,7 +99791,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "165__s0",
     "course_code": "MA23211",
@@ -100369,7 +100369,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "164__s1",
     "course_code": "HS23223",
@@ -100471,7 +100471,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "164__s1",
     "course_code": "HS23223",
@@ -100505,7 +100505,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "530__s1",
     "course_code": "MA23211",
@@ -101151,7 +101151,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "339__s0",
     "course_code": "MA23212",
@@ -101185,7 +101185,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "339__s0",
     "course_code": "MA23212",
@@ -101967,7 +101967,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "345__s1",
     "course_code": "PH23232",
@@ -102035,7 +102035,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "345__s1",
     "course_code": "PH23232",
@@ -102341,7 +102341,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "171__s0",
     "course_code": "GE23217",
@@ -102409,7 +102409,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "172__s0",
     "course_code": "HS23221",
@@ -102851,7 +102851,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10522__s0",
     "course_code": "AE23411",
@@ -102919,7 +102919,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10522__s0",
     "course_code": "AE23411",
@@ -103327,7 +103327,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10525__s0",
     "course_code": "AE23432",
@@ -103803,7 +103803,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "2__s0",
     "course_code": "CY23233",
@@ -104075,7 +104075,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "5__s0",
     "course_code": "GE23211",
@@ -104245,7 +104245,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "7__s0",
     "course_code": "HS23221",
@@ -104857,7 +104857,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "517__s0",
     "course_code": "HS23221",
@@ -105163,7 +105163,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "520__s0",
     "course_code": "PH23131",
@@ -105673,7 +105673,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10584__s0",
     "course_code": "AT23431",
@@ -105707,7 +105707,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10585__s0",
     "course_code": "AT23432",
@@ -105741,7 +105741,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10585__s0",
     "course_code": "AT23432",
@@ -106047,7 +106047,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10635__s0",
     "course_code": "CE23411",
@@ -106285,7 +106285,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10637__s0",
     "course_code": "CE23413",
@@ -106557,7 +106557,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10640__s0",
     "course_code": "CE23431",
@@ -106659,7 +106659,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10641__s0",
     "course_code": "BA23412",
@@ -106931,7 +106931,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10645__s0",
     "course_code": "CB23432",
@@ -107305,7 +107305,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10651__s0",
     "course_code": "MA23437",
@@ -107611,7 +107611,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10880__s1",
     "course_code": "CB23411",
@@ -107645,7 +107645,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10646__s1",
     "course_code": "CB23432",
@@ -108019,7 +108019,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10652__s1",
     "course_code": "MA23437",
@@ -108529,7 +108529,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "123__s0",
     "course_code": "GE23231",
@@ -108563,7 +108563,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "123__s0",
     "course_code": "GE23231",
@@ -108597,7 +108597,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "126__s0",
     "course_code": "HS23221",
@@ -109039,7 +109039,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "112__s1",
     "course_code": "BT23211",
@@ -109141,7 +109141,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "112__s1",
     "course_code": "BT23211",
@@ -109583,7 +109583,7 @@
   },
   {
     "day": "wed",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "130__s1",
     "course_code": "MA23212",
@@ -109923,7 +109923,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "113__s2",
     "course_code": "BT23211",
@@ -110093,7 +110093,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "119__s2",
     "course_code": "GE23117",
@@ -111011,7 +111011,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10655__s0",
     "course_code": "CS23432",
@@ -111351,7 +111351,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10657__s0",
     "course_code": "MA23433",
@@ -111487,7 +111487,7 @@
   },
   {
     "day": "saturday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10628__s0",
     "course_code": "CH23411",
@@ -111929,7 +111929,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10634__s0",
     "course_code": "MA23431",
@@ -112133,7 +112133,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10856__s0",
     "course_code": "MA23432",
@@ -112167,7 +112167,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10856__s0",
     "course_code": "MA23432",
@@ -112643,7 +112643,7 @@
   },
   {
     "day": "tuesday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10860__s0",
     "course_code": "RO23414",
@@ -112779,7 +112779,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10844__s0",
     "course_code": "MA23432",
@@ -113391,7 +113391,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10854__s0",
     "course_code": "MT23433",
@@ -113425,7 +113425,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10854__s0",
     "course_code": "MT23433",
@@ -113493,7 +113493,7 @@
   },
   {
     "day": "monday",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10845__s1",
     "course_code": "MA23432",
@@ -113901,7 +113901,7 @@
   },
   {
     "day": "thur",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10851__s1",
     "course_code": "MT23431",
@@ -114139,7 +114139,7 @@
   },
   {
     "day": "fri",
-    "time_slot": "8:40 - 9:20",
+    "time_slot": "8:45 - 9:25",
     "slot_index": 1,
     "course_instance_id": "10855__s1",
     "course_code": "MT23433",
